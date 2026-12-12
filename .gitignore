@@ -1,0 +1,23 @@
+# Large datasets
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.xlsx
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
